@@ -430,7 +430,7 @@ Example usage for a project using a compile commands database:
     ExitOnErr(createDirectories(OutDirectory));
 
     // Run the generator.
-    llvm::outs() << "Generating docs...\n";
+    llvm::outs() << "Govind is Generating Docs....\n";
 
     ExitOnErr(
         G->generateDocumentation(OutDirectory, std::move(USRToInfo), CDCtx));
